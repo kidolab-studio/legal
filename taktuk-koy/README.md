@@ -9,7 +9,7 @@ Mehmet Emin İnce'nin çocuklar için köy kurma oyunu **Taktuk Köy**'ün yasal
 The game collects no personal data: it does not connect to the internet, shows no ads and has no in-app purchases.
 Oyun hiçbir kişisel veri toplamaz: internete bağlanmaz, reklam göstermez, uygulama içi satın alma yoktur.
 
-Contact / İletişim: benbilirim2004@gmail.com
+Contact / İletişim: kidolab.support@gmail.com
 
 ---
 
