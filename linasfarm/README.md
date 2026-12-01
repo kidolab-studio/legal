@@ -8,7 +8,7 @@ kidolab'ın 5–6 yaş çocuklar için Android oyunu **Lina'nın Çiftliği**'ni
 The game collects no personal data: it does not connect to the internet, shows no ads and has no in-app purchases.
 Oyun hiçbir kişisel veri toplamaz: internete bağlanmaz, reklam göstermez, uygulama içi satın alma yoktur.
 
-Contact / İletişim: emirsalihgumruk@gmail.com
+Contact / İletişim: kidolab.support@gmail.com
 
 ---
 

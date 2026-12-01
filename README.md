@@ -5,10 +5,10 @@ kidolab-studio'nun yayımladığı oyunların yasal belgeleri (gizlilik politika
 
 | Game / Oyun | Documents / Belgeler | Contact / İletişim |
 | --- | --- | --- |
-| **Lina's Farm** (*Lina'nın Çiftliği*) | [Privacy Policy / Gizlilik Politikası](https://kidolab-studio.github.io/legal/linasfarm/privacy-policy) | emirsalihgumruk@gmail.com |
-| **Taktuk Köy** | [Privacy Policy / Gizlilik Politikası](https://kidolab-studio.github.io/legal/taktuk-koy/privacy-policy) · [Licenses / Lisanslar](https://kidolab-studio.github.io/legal/taktuk-koy/licenses) | benbilirim2004@gmail.com |
-| **Bouncy Zoo** | [Privacy Policy / Gizlilik Politikası](https://kidolab-studio.github.io/legal/bouncy-zoo/privacy-policy) | emirsalihgumruk@gmail.com |
-| **PizzaTopia** | [Privacy Policy / Gizlilik Politikası](https://kidolab-studio.github.io/legal/pizzatopia/privacy-policy) | emirsalihgumruk@gmail.com |
+| **Lina's Farm** (*Lina'nın Çiftliği*) | [Privacy Policy / Gizlilik Politikası](https://kidolab-studio.github.io/legal/linasfarm/privacy-policy) | kidolab.support@gmail.com |
+| **Taktuk Köy** | [Privacy Policy / Gizlilik Politikası](https://kidolab-studio.github.io/legal/taktuk-koy/privacy-policy) · [Licenses / Lisanslar](https://kidolab-studio.github.io/legal/taktuk-koy/licenses) | kidolab.support@gmail.com |
+| **Bouncy Zoo** | [Privacy Policy / Gizlilik Politikası](https://kidolab-studio.github.io/legal/bouncy-zoo/privacy-policy) | kidolab.support@gmail.com |
+| **PizzaTopia** | [Privacy Policy / Gizlilik Politikası](https://kidolab-studio.github.io/legal/pizzatopia/privacy-policy) | kidolab.support@gmail.com |
 
 ---
 
